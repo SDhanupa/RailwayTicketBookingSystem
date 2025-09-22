@@ -1,0 +1,6 @@
+C:\Users\ASUS\Documents\Visual Studio 2015\Projects\TrainBookingProject\BusBookingProject\TrainBookingProject\bin\BusBookingProject.dll.config
+C:\Users\ASUS\Documents\Visual Studio 2015\Projects\TrainBookingProject\BusBookingProject\TrainBookingProject\bin\BusBookingProject.dll
+C:\Users\ASUS\Documents\Visual Studio 2015\Projects\TrainBookingProject\BusBookingProject\TrainBookingProject\bin\BusBookingProject.pdb
+C:\Users\ASUS\Documents\Visual Studio 2015\Projects\TrainBookingProject\BusBookingProject\TrainBookingProject\obj\Debug\TrainBookingProject.csprojResolveAssemblyReference.cache
+C:\Users\ASUS\Documents\Visual Studio 2015\Projects\TrainBookingProject\BusBookingProject\TrainBookingProject\obj\Debug\BusBookingProject.dll
+C:\Users\ASUS\Documents\Visual Studio 2015\Projects\TrainBookingProject\BusBookingProject\TrainBookingProject\obj\Debug\BusBookingProject.pdb
